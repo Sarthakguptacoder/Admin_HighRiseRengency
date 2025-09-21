@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Admin_HighRiseRengency</string>
+    <!-- In app/src/main/res/values/strings.xml -->
+    <string name="default_web_client_id">YOUR_ACTUAL_WEB_CLIENT_ID_HERE</string>
+    <string name="client_id">203043224781-s1kha3l2aorckt48g020smm31r53ost1.apps.googleusercontent.com</string>
+</resources>
